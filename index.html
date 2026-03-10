@@ -1,0 +1,54 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ciphertech</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card" aria-labelledby="title">
+        <header class="cardheader">
+          <p class="eyebrow " id="signin">sign in</p>
+          <h1 id="title">Ciphertech</h1>
+          <p class="subtitle" id="sub">Use your account credentials to continue.</p>
+        </header>
+
+        <form id="authForm" class="form" novalidate>
+          <label class="field">
+            <span class="fieldlabel">Email</span>
+            <input
+              type="email"
+              name="email"
+              id="email"
+              placeholder="name@domain.com"
+              autocomplete="email"
+              required
+            />
+            <span class="fieldhint" id="emailHint"></span>
+          </label>
+
+          <label class="field">
+            <span class="fieldlabel">Password</span>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="••••••••"
+              autocomplete="current-password"
+              required
+            />
+            <span class="fieldhint" id="passwordHint"></span>
+          </label>
+
+          <div class="form__errors" id="formErrors" role="alert" aria-live="polite"></div>
+
+          <button class="button" type="submit">Continue</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
